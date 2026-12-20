@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for DIMIFICAL Uptimer.">
+  <title>Privacy Policy — DIMIFICAL Uptimer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #10131a;
+      color: #e8ebf2;
+      line-height: 1.65;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      background:
+        radial-gradient(ellipse at 50% 0, rgb(71 111 211 / 18%), transparent 55%),
+        #10131a;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px clamp(22px, 6vw, 56px);
+      border: 1px solid #2a3040;
+      border-radius: 18px;
+      background: #171b24;
+      box-shadow: 0 24px 70px rgb(0 0 0 / 28%);
+    }
+
+    .eyebrow {
+      color: #91adff;
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1 { margin: 8px 0 4px; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; }
+    h2 { margin: 32px 0 8px; font-size: 1.2rem; }
+    p, li { color: #c4cad7; }
+    a { color: #a9bdff; }
+    code {
+      padding: .12em .4em;
+      border-radius: 5px;
+      background: #252b38;
+      color: #e8ebf2;
+      font-size: .92em;
+    }
+
+    .updated { margin: 0; color: #929bac; font-size: .92rem; }
+    .summary {
+      margin-top: 28px;
+      padding: 16px 18px;
+      border-left: 3px solid #7798ff;
+      border-radius: 5px;
+      background: #202638;
+      color: #e8ebf2;
+    }
+    footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid #2a3040; color: #929bac; font-size: .9rem; }
+
+    @media (max-width: 520px) {
+      body { padding: 20px 12px; }
+      main { padding: 28px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">DIMIFICAL Uptimer</div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 19, 2026</p>
+    </header>
+
+    <p class="summary">
+      Uptimer is designed to track how long applications run on your computer.
+      According to its described functionality, this information is processed and
+      stored locally; Uptimer does not send it over the network.
+    </p>
+
+    <h2>Information Uptimer uses</h2>
+    <p>
+      To show application running times, Uptimer checks locally available
+      information about running applications, their start times, and window
+      titles. It uses this information to calculate the current session time and
+      cumulative total time. Window titles are read locally and are not saved in
+      the totals file. Application names and timing information are used on your
+      device for this purpose.
+    </p>
+
+    <h2>Local storage and retention</h2>
+    <p>
+      Cumulative totals are saved in a local <code>session-totals.json</code>
+      file rather than browser <code>localStorage</code>. Uptimer periodically
+      writes updated totals, including when its window is hidden, when the
+      application closes, and after a total is reset. Resetting a total removes
+      that application's accumulated time from the saved totals.
+    </p>
+    <p>
+      The file remains on your computer until it is removed by you or by the
+      application. Uninstalling Uptimer may not remove separately stored data.
+      You can delete <code>session-totals.json</code> yourself to remove the
+      saved totals; doing so will also remove the recorded history in that file.
+    </p>
+
+    <h2>Network, analytics, and sharing</h2>
+    <p>
+      Uptimer uses the TurboWarp Network extension only to open the privacy
+      policy in a new browser tab. Loading that page uses the browser's network
+      connection to contact the site hosting it, which may receive routine
+      connection details from your browser. Uptimer does not send application
+      names, window titles, usage times, or saved totals to the policy page, the
+      developer, or other parties. Uptimer does not use online analytics or
+      advertising.
+    </p>
+
+    <h2>Permissions and system access</h2>
+    <p>
+      Uptimer needs to inspect running applications on your computer to provide
+      its core timing feature, including reading their window titles locally.
+      Its system checks are occasional, and it refreshes the running-applications
+      list only when you request a refresh. System commands are run without a
+      shell, and application names are checked before use.
+    </p>
+
+    <h2>Publisher</h2>
+    <p>
+      Uptimer is published by JAYVARAMAN NGETH. For privacy questions, contact
+      <a href="mailto:dimifical@gmail.com">dimifical@gmail.com</a>.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      This policy may be updated if Uptimer's functionality or data practices
+      change. The date at the top indicates when this page was last revised.
+    </p>
+
+    <footer>
+      This policy describes Uptimer's stated behavior. Review the application's
+      source and behavior if you need to verify how it works.
+    </footer>
+  </main>
+</body>
+</html>
