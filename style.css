@@ -87,6 +87,29 @@ header h1,
 /* headings & links */
 header h1, header p{margin:0; text-align:center}
 .project h2{margin:0 0 0.5rem; font-size:1.15rem}
+.project h2 a::after{
+  content:"";
+  display:inline-block;
+  width:0.38em;
+  height:0.38em;
+  margin:0 0 0.18em 0.45em;
+  border-right:2px solid currentColor;
+  border-bottom:2px solid currentColor;
+  opacity:0;
+  transform:translateY(-0.2em) rotate(45deg);
+  transition:opacity .18s ease, transform .18s ease;
+}
+.project h2 a:hover,
+.project h2 a:focus-visible{
+  color:#fff;
+  text-decoration:underline;
+  text-underline-offset:0.25em;
+}
+.project h2 a:hover::after,
+.project h2 a:focus-visible::after{
+  opacity:1;
+  transform:translateY(0) rotate(45deg);
+}
 .project a{
   color:var(--accent);
   text-decoration:none;
