@@ -70,7 +70,6 @@ header h1,
 
 .project:hover{
   transform:translateY(-6px);
-  box-shadow:0 20px 40px rgba(0,0,0,0.42);
 }
 
 .project img.thumb{
@@ -83,20 +82,28 @@ header h1,
   box-shadow:0 8px 20px rgba(0,0,0,0.25);
   object-fit:cover;
 }
+.project img.thumb.is-broken{box-shadow:none}
 
 /* headings & links */
 header h1, header p{margin:0; text-align:center}
 .project h2{margin:0 0 0.5rem; font-size:1.15rem}
+.project h2 a{
+  position:relative;
+  display:inline-block;
+}
 .project h2 a::after{
   content:"";
+  position:absolute;
+  top:50%;
+  left:calc(100% + 0.45em);
   display:inline-block;
   width:0.38em;
   height:0.38em;
-  margin:0 0 0.18em 0.45em;
+  margin:0;
   border-right:2px solid currentColor;
   border-bottom:2px solid currentColor;
   opacity:0;
-  transform:translateY(-0.2em) rotate(45deg);
+  transform:translateY(calc(-50% - 0.2em)) rotate(45deg);
   transition:opacity .18s ease, transform .18s ease;
 }
 .project h2 a:hover,
@@ -108,7 +115,7 @@ header h1, header p{margin:0; text-align:center}
 .project h2 a:hover::after,
 .project h2 a:focus-visible::after{
   opacity:1;
-  transform:translateY(0) rotate(45deg);
+  transform:translateY(-50%) rotate(45deg);
 }
 .project a{
   color:var(--accent);
