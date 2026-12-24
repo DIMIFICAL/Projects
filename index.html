@@ -201,6 +201,11 @@
 
   <script>
   document.querySelectorAll('.project a img.thumb').forEach(img=>{
+    if(img.complete && img.naturalWidth===0){
+      img.classList.add('is-broken');
+    }else{
+      img.addEventListener('error', ()=>img.classList.add('is-broken'), {once:true});
+    }
     img.addEventListener('click', e=>{
       e.preventDefault();
       const full = img.parentElement.getAttribute('href');
