@@ -54,7 +54,7 @@ header h1,
 
 /* centered content inside each card */
 .project{
-  background:transparent;
+  background:var(--card-bg);
   border-radius:12px;
   padding:1.75rem;
   display:flex;
@@ -63,7 +63,7 @@ header h1,
   justify-content:center;      /* vertical centering */
   text-align:center;           /* horizontal centering of text */
   min-height:160px;
-  box-shadow:none;
+  box-shadow:0 4px 16px rgba(0,0,0,0.16);
   backdrop-filter:none;
   transition:transform .25s ease;
 }
@@ -167,3 +167,5 @@ footer{
 #commentDrawer, #commentDrawer * { color: var(--deep-purple) !important }
 #commentDrawer h3 { color: var(--deep-purple) !important }
 #commentsList div { color: var(--deep-purple) !important }
+
+
